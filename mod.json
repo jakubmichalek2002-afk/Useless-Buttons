@@ -1,0 +1,14 @@
+{
+    "geode": "6.1.0",
+    "gd": {
+        "win": "2.2091",
+        "android": "2.2091",
+        "mac": "2.2091",
+        "ios": "2.2091"
+    },
+    "id": "yourname.useless-buttons",
+    "name": "Useless Buttons",
+    "version": "v1.0.0",
+    "developer": "YourName",
+    "description": "Troll mod: can crash your game, kick you out of levels and remove mana orbs!"
+}
